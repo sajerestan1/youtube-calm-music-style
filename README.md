@@ -218,3 +218,7 @@ Album 05 is documented in [albums/album-05-home-feels-like-sunday.md](albums/alb
 Use the same recognizable young man while changing his posture, outfit, activity, and environment from album to album. For this album he is home in a bright apartment after the day, wearing headphones. Keep the scene warm and clearly different from the Album 04 train.
 
 The sample reference video page showed about 62k views at two weeks old on 25 November 2026. The checked frame showed a still image; verify the full video before documenting motion or camera-angle changes. Learn its packaging structure without copying its exact words or artwork.
+
+## After approval of the finished video
+
+After the user approves the finished, verified cut, follow the [release package gate](RELEASE_PACKAGE.md): one separately composed cover per approved export ratio, plus the video title, description and relevant tags. A production/pilot approval or export queue does not count. Nothing is posted as part of this step. Keep the recognizable character, mood and visual setting of the exact approved album, with a bright, clear image. Preserve the existing title, track list, measured chapters and audio credits. The current workflow’s normal landscape art stays landscape unless a different final video ratio is genuinely produced and approved.
